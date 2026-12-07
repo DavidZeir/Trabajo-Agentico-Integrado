@@ -1,0 +1,40 @@
+{
+	"Modelos": {
+		"Claude": {
+			"Líder": { "Modelo": "opus", "Razonamiento": "high" },
+			"Implementador": { "Modelo": "opus", "Razonamiento": "high" },
+			"RevisorEtapa": { "Programa": "Claude", "Modelo": "opus", "Razonamiento": "high" },
+			"RevisorPrincipal": { "Programa": "Claude", "Modelo": "opus", "Razonamiento": "high" }
+		},
+		"Codex": {
+			"Líder": { "Modelo": "sol", "Razonamiento": "high" },
+			"Implementador": { "Modelo": "sol", "Razonamiento": "high" },
+			"RevisorEtapa": { "Programa": "Codex", "Modelo": "sol", "Razonamiento": "high" },
+			"RevisorPrincipal": { "Programa": "Codex", "Modelo": "sol", "Razonamiento": "high" }
+		},
+		"Antigravity": {
+			"Líder": { "Modelo": "neon", "Razonamiento": "high" },
+			"Implementador": { "Modelo": "neon", "Razonamiento": "high" },
+			"RevisorEtapa": { "Programa": "Antigravity", "Modelo": "neon", "Razonamiento": "high" },
+			"RevisorPrincipal": { "Programa": "Antigravity", "Modelo": "neon", "Razonamiento": "high" }
+		}
+	},
+	"Paradas": {
+		"RevisarPruebas": false,
+		"AprobarPlan": true,
+		"RevisarCadaEtapa": false,
+		"AprobarAntesDeSubir": true
+	},
+	"VueltasMáximas": {
+		"RevisorPlan": 3,
+		"RevisorPruebas": 5,
+		"RevisorEtapa": 3,
+		"RevisorPuerta": 3,
+		"RevisorFinal": 5,
+		"RevisarYCorregir": 5
+	},
+	"PruebasGemelas": true,
+	"LíneasParaEtapaPropia": 300,
+	"SugerirMcpDiseño": true,
+	"ConocimientosDirector": []
+}
